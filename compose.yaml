@@ -21,7 +21,7 @@ services:
     container_name: jobingo-backend
     restart: always
     build:
-      context: ./jobingo-backend
+      context: ./backend
       dockerfile: Dockerfile
     image: jobingo-backend:latest
     command: sh -c "npx prisma migrate deploy && npm run start"
@@ -42,7 +42,7 @@ services:
     container_name: jobingo-frontend
     restart: always
     build:
-      context: ./jobingo-frontend
+      context: ./frontend
       dockerfile: Dockerfile
     image: jobingo-frontend:latest
     environment:
